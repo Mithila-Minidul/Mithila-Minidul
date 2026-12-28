@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Mithila Minidul — software engineering undergraduate at SLIIT. I build full-stack products from the interface down to the database." width="100%">
+<img src="assets/banner.webp" alt="Mithila Minidul — software engineering undergraduate at SLIIT. Animated 3D miniature village with a hospital, café, cottage, kiosk, plane, cars, cyclist, dog walker and a traveller with a suitcase." width="100%">
 
 I'm a Software Engineering undergraduate at SLIIT. I build complete products — the interface, the API, the data model, and the parts that keep them honest.
 
