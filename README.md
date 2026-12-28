@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Mithila Minidul — software engineering undergraduate at SLIIT. I build full-stack products from the interface down to the database." width="100%">
 
-I'm a software engineering undergraduate at SLIIT. I build complete products — the interface, the API, the data model, and the parts that keep them honest.
+I'm a Software Engineering undergraduate at SLIIT. I build complete products — the interface, the API, the data model, and the parts that keep them honest.
 
 ## Selected work
 
