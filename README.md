@@ -25,17 +25,7 @@ A location-aware marketplace connecting boarders with property owners, with a se
 
 [Portfolio](https://mithila-minidul.github.io/#work)
 
-## How I build
 
-- **Make the boundary explicit.** Auth, permissions and audit logging live on the server; the UI only reflects them.
-- **Put a human where mistakes are expensive.** AI can draft; approval is a state transition, not a suggestion.
-- **Treat CI and tests as part of the feature.** If it isn't checked on every pull request, it isn't done.
-
-## Now
-
-- Software engineering undergraduate at SLIIT.
-- Building MediCore and TripCraft, and fixing the sharp edges I find in my own work.
-- Going deeper into production AI: evaluation, guardrails and observability.
 
 ## Elsewhere
 
